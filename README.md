@@ -1,10 +1,10 @@
 # Dot & Inbox for Replit
 
-Prepare a private, printable estimate for one new standard .com in a UK customer’s name and one to five separate 15 GB business mailboxes. The example uses the existing [Dot & Inbox API](https://dot-and-inbox.wasimt.chatgpt.site/agents/). It needs no account credentials, deployment or external packages.
+Prepare a private, printable estimate for one new standard .com in a UK customer’s name and one to five separate 15 GB business mailboxes. The example uses the existing [Dot & Inbox API](https://dotandinbox.com/agents/). It needs no account credentials, deployment or external packages.
 
 **Rehearsal only.** No orders, payments, availability checks, registration, DNS changes or email setup. Prices are dated and non-binding. Confirm current terms before using a figure in a proposal.
 
-[Import into Replit](https://replit.com/github.com/wasim-arch/dot-and-inbox-replit) · [Agent skill](.agents/skills/uk-domain-email/SKILL.md) · [Developer guide](https://dot-and-inbox.wasimt.chatgpt.site/builders/setup/?via=replit&test=1#platform)
+[Import into Replit](https://replit.com/github.com/wasim-arch/dot-and-inbox-replit) · [Agent skill](.agents/skills/uk-domain-email/SKILL.md) · [Developer guide](https://dotandinbox.com/builders/setup/?via=replit&test=1#platform)
 
 ## Test in Replit
 
