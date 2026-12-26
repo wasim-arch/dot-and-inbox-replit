@@ -1,0 +1,3 @@
+entrypoint = "handover.mjs"
+modules = ["nodejs-22"]
+run = ["node", "handover.mjs"]
